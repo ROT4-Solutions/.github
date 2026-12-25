@@ -6,6 +6,9 @@
 
 [![​Website](https://img.shields.io/badge/Website-14658C?style=for-the-badge)](https://rot4.com.eg/) [![​LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/rot4) [![​Contact us](https://img.shields.io/badge/Contact%20us-118B86?style=for-the-badge)](https://rot4.com.eg/contact)
 
+
+[![​Verified domain](https://img.shields.io/badge/Verified%20domain-177F83?style=flat-square&logo=github&logoColor=white)](https://github.com/ROT4-Solutions) [![​Security policy](https://img.shields.io/badge/Security%20policy-155B85?style=flat-square)](https://github.com/ROT4-Solutions/.github/blob/main/SECURITY.md) [![​Private vulnerability reporting](https://img.shields.io/badge/Private%20vulnerability%20reporting-177F83?style=flat-square)](https://github.com/ROT4-Solutions/.github/security)
+
 </div>
 
 ---
@@ -42,7 +45,13 @@
 
 Our official GitHub organization is the home for software development, technical collaboration, automation, reusable tools and engineering documentation as our public portfolio develops.
 
-[![​Explore repositories](https://img.shields.io/badge/Explore%20repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/ROT4-Solutions/repositories) [![​Security policy](https://img.shields.io/badge/Security%20policy-177F83?style=for-the-badge)](https://github.com/ROT4-Solutions/.github/blob/main/SECURITY.md)
+[![​Explore repositories](https://img.shields.io/badge/Explore%20repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/ROT4-Solutions/repositories)
+
+| Featured repository | Purpose |
+| :--- | :--- |
+| [ROT4-Solutions/.github](https://github.com/ROT4-Solutions/.github) | Organization profile, community information and responsible vulnerability disclosure. |
+
+[View our security policy](https://github.com/ROT4-Solutions/.github/blob/main/SECURITY.md) · [Repository security](https://github.com/ROT4-Solutions/.github/security)
 
 ## Connect with us
 
@@ -59,7 +68,7 @@ Our official GitHub organization is the home for software development, technical
 
 <div align="center">
 
-**Let’s build what comes next.**
+[![Let’s build what comes next — ROT4](./rot4-footer.svg)](https://rot4.com.eg/contact)
 
 ROT4 Advanced Technology Solutions · روت فور للحلول التكنولوجية المتقدمة
 
