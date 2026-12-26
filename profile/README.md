@@ -43,15 +43,30 @@
 
 ## Engineering & collaboration
 
-Our official GitHub organization is the home for software development, technical collaboration, automation, reusable tools and engineering documentation as our public portfolio develops.
+Our public portfolio brings practical tools for IT administrators, infrastructure engineers, security teams and hosting professionals together with open-source engineering documentation.
 
-[![​Explore repositories](https://img.shields.io/badge/Explore%20repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/ROT4-Solutions/repositories)
+**[Open ROT4 Engineering Hub](https://rot4-solutions.github.io/rot4-engineering-hub/)** · [Hub source](https://github.com/ROT4-Solutions/rot4-engineering-hub) · [All repositories](https://github.com/orgs/ROT4-Solutions/repositories)
 
-| Featured repository | Purpose |
-| :--- | :--- |
-| [ROT4-Solutions/.github](https://github.com/ROT4-Solutions/.github) | Organization profile, community information and responsible vulnerability disclosure. |
+### Engineering tool collection
 
-[View our security policy](https://github.com/ROT4-Solutions/.github/blob/main/SECURITY.md) · [Repository security](https://github.com/ROT4-Solutions/.github/security)
+| Practice | Project | Execution |
+| :--- | :--- | :--- |
+| Cybersecurity | [Email Security Checker](https://github.com/ROT4-Solutions/rot4-email-security-checker) · [Open tool](https://rot4-solutions.github.io/rot4-email-security-checker/) | Browser |
+| Cybersecurity | [Web Security Scanner](https://github.com/ROT4-Solutions/rot4-web-security-scanner) · [Demo](https://rot4-solutions.github.io/rot4-web-security-scanner/) | Local engine / demo |
+| Cybersecurity | [SSL Certificate Decoder](https://github.com/ROT4-Solutions/rot4-ssl-certificate-decoder) · [Open tool](https://rot4-solutions.github.io/rot4-ssl-certificate-decoder/) | Browser |
+| Cybersecurity | [Log Analyzer](https://github.com/ROT4-Solutions/rot4-log-analyzer) · [Open tool](https://rot4-solutions.github.io/rot4-log-analyzer/) | Browser |
+| Networking | [Network Designer](https://github.com/ROT4-Solutions/rot4-network-designer) · [Open tool](https://rot4-solutions.github.io/rot4-network-designer/) | Browser |
+| Networking | [Network Scanner](https://github.com/ROT4-Solutions/rot4-network-scanner) · [Demo](https://rot4-solutions.github.io/rot4-network-scanner/) | Local engine / demo |
+| Infrastructure | [RAID & Storage Calculator](https://github.com/ROT4-Solutions/rot4-raid-storage-calculator) · [Open tool](https://rot4-solutions.github.io/rot4-raid-storage-calculator/) | Browser |
+| Infrastructure | [UPS & Power Calculator](https://github.com/ROT4-Solutions/rot4-ups-power-calculator) · [Open tool](https://rot4-solutions.github.io/rot4-ups-power-calculator/) | Browser |
+| Infrastructure | [CCTV Storage Calculator](https://github.com/ROT4-Solutions/rot4-cctv-storage-calculator) · [Open tool](https://rot4-solutions.github.io/rot4-cctv-storage-calculator/) | Browser |
+| Infrastructure | [Server Rack Designer](https://github.com/ROT4-Solutions/rot4-server-rack-designer) · [Open tool](https://rot4-solutions.github.io/rot4-server-rack-designer/) | Browser |
+| Hosting & Domains | [Domain Health Check](https://github.com/ROT4-Solutions/rot4-domain-health-check) · [Open tool](https://rot4-solutions.github.io/rot4-domain-health-check/) | Browser |
+| Hosting & Domains | [Hosting Advisor](https://github.com/ROT4-Solutions/rot4-hosting-advisor) · [Open tool](https://rot4-solutions.github.io/rot4-hosting-advisor/) | Browser |
+
+Browser tools document their limitations. The two scanner previews are sample-only; real assessments require their documented local engines and authorization. Results are engineering evidence, not certifications.
+
+[Security policy](https://github.com/ROT4-Solutions/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/ROT4-Solutions/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/ROT4-Solutions/.github/blob/main/SUPPORT.md) · [Code of conduct](https://github.com/ROT4-Solutions/.github/blob/main/CODE_OF_CONDUCT.md)
 
 ## Connect with us
 
